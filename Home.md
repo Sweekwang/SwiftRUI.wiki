@@ -20,5 +20,19 @@ invaluable in shaping a library that truly meets the needs of the Swift develope
 
 ### Key Features
   - <b>Comprehensive Component Library</b>: A growing collection of SwiftUI components that are versatile and easy to customize.
+  - <b>Theming</b>:
   - <b>SwiftUI-Focused</b>: Tailored specifically for SwiftUI, ensuring seamless integration with your Swift projects.
   - <b>Beta Access</b>: Early access to new features and components, allowing you to stay ahead in SwiftUI development.
+
+## Example:
+Using SwiftRUI components can be very easy like using SwiftUI components. Here is an example of how to create a rounded corner buttons.
+
+```
+
+```
+
+## Outline:
+Consult the outline in a sequential manner or according to your specific interests:
+
+1.
+
