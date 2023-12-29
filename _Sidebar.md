@@ -1,6 +1,11 @@
 # Table of Contents
 
 - [[Home]]
-- [[RUIButton]]
 - [[Installation]]
+
+## Theme
+
+## Components
+### Buttons
+- [[RUIButton]]
 
