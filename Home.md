@@ -34,5 +34,5 @@ Using SwiftRUI components can be very easy like using SwiftUI components. Here i
 ## Outline:
 Consult the outline in a sequential manner or according to your specific interests:
 
-1.
+1. [Installation](https://github.com/Sweekwang/SwiftRUI/wiki/Installation)
 
