@@ -5,7 +5,7 @@
 
 ## Theme
 
-## Components
-### Buttons
+
+## Buttons
 - [[RUIButton]]
 
