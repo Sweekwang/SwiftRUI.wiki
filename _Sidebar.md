@@ -5,8 +5,7 @@
 
 ## Theme
 
-## Text
-- [[Text Modifier]]
+## [[Text Modifier]]
 - [[.title()]]
 
 ## Buttons
