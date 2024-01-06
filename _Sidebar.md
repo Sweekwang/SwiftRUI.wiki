@@ -7,6 +7,7 @@
 
 ## Text
 - [[Text Modifier]]
+- [[.title()]]
 
 ## Buttons
 - [[RUIButton]]
