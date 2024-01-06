@@ -5,6 +5,8 @@
 
 ## Theme
 
+## Text
+- [[Text Modifier]]
 
 ## Buttons
 - [[RUIButton]]
