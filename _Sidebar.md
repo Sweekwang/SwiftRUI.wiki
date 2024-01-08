@@ -3,7 +3,7 @@
 - [[Home]]
 - [[Installation]]
 
-## Theme
+## [[Theme]]
 
 ## [[Text Modifier]]
 - [[.title()]]
