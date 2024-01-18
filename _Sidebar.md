@@ -4,6 +4,7 @@
 - [[Installation]]
 
 ## [[Theme]]
+- [[Navigation Color]]
 
 ## [[Text Modifier]]
 - [[.title()]]
