@@ -6,7 +6,7 @@
 ## [[Theme]]
 - [[Navigation Color]]
 
-## [[Text Modifier]]
+## [[Typography Modifier]]
 - [[.title()]]
 - [[.headline()]]
 - [[.subhead()]]
