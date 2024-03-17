@@ -6,15 +6,6 @@
 ## [[Theme]]
 - [[Navigation Color]]
 
-## [[Typography Modifier]]
-- [[.title()]]
-- [[.headline()]]
-- [[.subhead()]]
-- [[.body()]]
-- [[.label()]]
-- [[.callout()]]
-- [[.link()]]
-
-## Buttons
-- [[RUIButton]]
+## Components
+- [[Typography]]
 
