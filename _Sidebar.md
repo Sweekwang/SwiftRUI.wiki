@@ -1,11 +1,21 @@
-# Table of Contents
+<details>
+  <summary><b>Get Started</b></summary>
+  
+  - [Overview](https://github.com/Sweekwang/SwiftRUI/wiki)
+  - Installation
+</details>
 
-- [[Home]]
-- [[Installation]]
+<details>
+  <summary><b>Customization</b></summary>
+  
+  - [[Theme]]
+  - [[Navigation Color]]
+</details>
 
-## [[Theme]]
-- [[Navigation Color]]
+<details>
+  <summary><b>Components</b></summary>
 
-## Components
-- [[Typography]]
+  - [[Typography]]
+</details>
+
 
