@@ -9,6 +9,7 @@
   <summary><b>Customization</b></summary>
   
   - [[Theme]]
+  - [[Preview Theme]]
   - [[Navigation Color]]
 </details>
 
