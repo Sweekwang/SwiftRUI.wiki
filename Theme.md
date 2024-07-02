@@ -6,10 +6,7 @@ throughout your app.
 
 ## Table of Contents
   - [Default Application](#default-application)
-  - [Customization of Theme](#customization-of-theme)
-  - [Usage of Theme on your components or app](#usage-of-theme-on-your-components-or-ap)
-  - [API References](api-references)
-    - [`Theme()`](#theme-1)
+  - [Usages](#usages-customization-of-theme)
 
 ## Default Application
 - Automatic Integration: `Theme` is automatically used in all SwiftRUI components. If no specific 
