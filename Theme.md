@@ -17,35 +17,88 @@ colors are stated in your component, the Theme’s default or customized colors 
 - Consistent Aesthetics: This default application helps maintain a cohesive visual experience, 
 with consistent color usage across all UI elements.
 
-## Customization of Theme
+## Usages (Customization of Theme)
 Modifying the `Theme` allows you to easily change the color scheme of the SwiftUI Components.
-If your app also used Theme, it will also affecting all components that use Theme colors.
+If your app also used Theme, it will also affecting all components that use Theme colors. 
 
-You can easily apply the your custom theme to your entire application or compomenets. 
+### 1. Create Colors and Fonts Theme
+Example of colors and fonts theme. For more informations vists: 
+```
+import SwiftUI
+import SwiftRUI
 
-1) Declare the custom theme at the top level of your app using `.environment`.
-Refer to [Theme API](#Theme) to see the parameter that you can change. You can use
-1. .environment(\.theme, theme)
-2. .applyThemeEnvironment(theme)
+let colorsTheme = ColorTheme(
+    accent: Color.blue
+)
+
+let fontsTheme = FontTheme(
+    body: Font.body
+)
+```
+
+### 2. Create `Theme` object
+This theme object can be injected into the environment. This allows all the SwiftRUI components to use this styles.
 
 ```
 import SwiftRUI
 
-let theme = Theme(primaryColor: .orange, secondaryColor: .lightGray, backgroundColor: .white)
+let theme = Theme(
+    colors: colorsTheme,
+    fonts: fontsTheme
+)
+```
+
+### 3. Applying Theme
+You can easily apply the your custom theme to your entire application or compomenets. 
+
+1) Declare the custom theme at the top level of your app using `.environment`.
+Refer to [Theme API](#Theme) to see the parameter that you can change. You can use
+1. `.environment(\.theme, theme)`
+2. `.applyThemeEnvironment(theme)`
+
+```
+import SwiftUI
+import SwiftRUI
 
 @main
-struct MyApp: App {
+struct SwiftRUIExampleApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
-                .environment(\.theme, theme)
+                .applyThemeEnvironment(theme)
+        }
+    }
+}
+```
+
+<details>
+<summary>Example using `.envinoment`</summary>
+
+```
+@main
+struct SwiftRUIExampleApp: App {
+    var body: some Scene {
+        WindowGroup {
+            ContentView()
+                .applyThemeEnvironment(theme)
         }
     }
 }
 
 ```
+</details>
 
-## Usage of Theme on your components or app
+### 6. Apply in Preview
+
+```
+#Preview {
+    ContentView()
+        .applyThemeEnvironment(theme)
+}
+
+```
+
+### 5. (Optional) Usage of Theme on your components or app
 Leverage the Theme within individual components or across all your app by accessing the theme properties directly. 
 This ensures that your components are always in sync with the overall color scheme of your app.
 
